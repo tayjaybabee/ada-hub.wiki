@@ -3,7 +3,7 @@ If you want to get a look at the docs for AdaHub but you don't have network acce
 > **Please Note:**
 >     _The instructions found on this page of the AdaHub Wiki are mainly for developers, or the overly curious. One can find (once a stable release occurs) the most up-to-date, accurate, and complete documentation for the latest stable release on ReadTheDocs, Inspyre.tech, and this very wiki. The most likely common use of these instructions would be if you wanted to preview the documentation on changes you just made locally._
 
-1. `pip3 install sphinx sphinx-apidoc sphinx-rtd-theme`
+1. `pip3 install sphinx sphinx-autoapi sphinx-rtd-theme`
 2. `cd PROJECT_ROOT/docs`
 3. `make html`
 
