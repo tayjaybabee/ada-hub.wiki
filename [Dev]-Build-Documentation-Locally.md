@@ -12,6 +12,5 @@ If you want to get a look at the docs for AdaHub but you don't have network acce
 
 4. `cd _build/html`
 5. `BROWSER_PROG index.html`
-_
 
     
