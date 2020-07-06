@@ -8,12 +8,12 @@ Here's a list of things that work:
 
 Here's a list of things that don't:
 
-- [] Access to local weather through DarkSky API in the same window as your device's sensors.
-- [] Easy install through pip package manager.
-- [] Automatic time-interval polling of the Sense Hat sensors.
-- [] Application preferences menu in the GUI.
-  - [] Should be able to save preferences to the settings.ini file
-  - [] Should be able to restart the main window/program if needed
--[] AND MORE!
+- [ ] Access to local weather through DarkSky API in the same window as your device's sensors.
+- [ ] Easy install through pip package manager.
+- [ ] Automatic time-interval polling of the Sense Hat sensors.
+- [ ] Application preferences menu in the GUI.
+  - [ ] Should be able to save preferences to the settings.ini file
+  - [ ] Should be able to restart the main window/program if needed
+- [ ] AND MORE!
 
 Much more will be added/modified/etc from this list.
